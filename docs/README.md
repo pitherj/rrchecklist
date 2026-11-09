@@ -10,7 +10,7 @@
   "title": "Top 10 Repositories by Visitors",
   "data": {
     "values": [
-      {"repository": "rrchecklist", "views": 125}
+      {"repository": "rrchecklist", "views": 127}
     ]
   },
   "mark": "bar",
@@ -30,7 +30,7 @@
   "title": "Top 10 Repositories by Git Clones",
   "data": {
     "values": [
-      {"repository": "rrchecklist", "clones": 440}
+      {"repository": "rrchecklist", "clones": 443}
     ]
   },
   "mark": "bar",
@@ -191,6 +191,12 @@
       {"date": "2026-10-30", "type": "Total Views", "value": 0},
       {"date": "2026-10-31", "type": "Total Views", "value": 1},
       {"date": "2026-11-01", "type": "Total Views", "value": 0},
+      {"date": "2026-11-02", "type": "Total Views", "value": 0},
+      {"date": "2026-11-03", "type": "Total Views", "value": 1},
+      {"date": "2026-11-04", "type": "Total Views", "value": 0},
+      {"date": "2026-11-05", "type": "Total Views", "value": 1},
+      {"date": "2026-11-06", "type": "Total Views", "value": 0},
+      {"date": "2026-11-07", "type": "Total Views", "value": 0},
       {"date": "2026-06-16", "type": "Unique Views", "value": 0},
       {"date": "2026-06-17", "type": "Unique Views", "value": 0},
       {"date": "2026-06-18", "type": "Unique Views", "value": 0},
@@ -329,7 +335,13 @@
       {"date": "2026-10-29", "type": "Unique Views", "value": 0},
       {"date": "2026-10-30", "type": "Unique Views", "value": 0},
       {"date": "2026-10-31", "type": "Unique Views", "value": 1},
-      {"date": "2026-11-01", "type": "Unique Views", "value": 0}
+      {"date": "2026-11-01", "type": "Unique Views", "value": 0},
+      {"date": "2026-11-02", "type": "Unique Views", "value": 0},
+      {"date": "2026-11-03", "type": "Unique Views", "value": 1},
+      {"date": "2026-11-04", "type": "Unique Views", "value": 0},
+      {"date": "2026-11-05", "type": "Unique Views", "value": 1},
+      {"date": "2026-11-06", "type": "Unique Views", "value": 0},
+      {"date": "2026-11-07", "type": "Unique Views", "value": 0}
     ]
   },
   "mark": "line",
@@ -510,6 +522,12 @@
       {"date": "2026-10-30", "type": "Total Clones", "value": 1},
       {"date": "2026-10-31", "type": "Total Clones", "value": 0},
       {"date": "2026-11-01", "type": "Total Clones", "value": 0},
+      {"date": "2026-11-02", "type": "Total Clones", "value": 2},
+      {"date": "2026-11-03", "type": "Total Clones", "value": 0},
+      {"date": "2026-11-04", "type": "Total Clones", "value": 0},
+      {"date": "2026-11-05", "type": "Total Clones", "value": 0},
+      {"date": "2026-11-06", "type": "Total Clones", "value": 0},
+      {"date": "2026-11-07", "type": "Total Clones", "value": 1},
       {"date": "2026-06-16", "type": "Unique Clones", "value": 1},
       {"date": "2026-06-17", "type": "Unique Clones", "value": 2},
       {"date": "2026-06-18", "type": "Unique Clones", "value": 1},
@@ -648,7 +666,13 @@
       {"date": "2026-10-29", "type": "Unique Clones", "value": 1},
       {"date": "2026-10-30", "type": "Unique Clones", "value": 1},
       {"date": "2026-10-31", "type": "Unique Clones", "value": 0},
-      {"date": "2026-11-01", "type": "Unique Clones", "value": 0}
+      {"date": "2026-11-01", "type": "Unique Clones", "value": 0},
+      {"date": "2026-11-02", "type": "Unique Clones", "value": 1},
+      {"date": "2026-11-03", "type": "Unique Clones", "value": 0},
+      {"date": "2026-11-04", "type": "Unique Clones", "value": 0},
+      {"date": "2026-11-05", "type": "Unique Clones", "value": 0},
+      {"date": "2026-11-06", "type": "Unique Clones", "value": 0},
+      {"date": "2026-11-07", "type": "Unique Clones", "value": 1}
     ]
   },
   "mark": "line",
@@ -684,5 +708,5 @@
 
 | Referral Source | Views | Unique Visitors |
 |-|-|-|
-| github.com | 1 | 1 |
+| aocr.org | 1 | 1 |
 
