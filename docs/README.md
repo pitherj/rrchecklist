@@ -30,7 +30,7 @@
   "title": "Top 10 Repositories by Git Clones",
   "data": {
     "values": [
-      {"repository": "rrchecklist", "clones": 443}
+      {"repository": "rrchecklist", "clones": 452}
     ]
   },
   "mark": "bar",
@@ -197,6 +197,13 @@
       {"date": "2026-11-05", "type": "Total Views", "value": 1},
       {"date": "2026-11-06", "type": "Total Views", "value": 0},
       {"date": "2026-11-07", "type": "Total Views", "value": 0},
+      {"date": "2026-11-08", "type": "Total Views", "value": 0},
+      {"date": "2026-11-09", "type": "Total Views", "value": 0},
+      {"date": "2026-11-10", "type": "Total Views", "value": 0},
+      {"date": "2026-11-11", "type": "Total Views", "value": 0},
+      {"date": "2026-11-12", "type": "Total Views", "value": 0},
+      {"date": "2026-11-13", "type": "Total Views", "value": 0},
+      {"date": "2026-11-14", "type": "Total Views", "value": 0},
       {"date": "2026-06-16", "type": "Unique Views", "value": 0},
       {"date": "2026-06-17", "type": "Unique Views", "value": 0},
       {"date": "2026-06-18", "type": "Unique Views", "value": 0},
@@ -341,7 +348,14 @@
       {"date": "2026-11-04", "type": "Unique Views", "value": 0},
       {"date": "2026-11-05", "type": "Unique Views", "value": 1},
       {"date": "2026-11-06", "type": "Unique Views", "value": 0},
-      {"date": "2026-11-07", "type": "Unique Views", "value": 0}
+      {"date": "2026-11-07", "type": "Unique Views", "value": 0},
+      {"date": "2026-11-08", "type": "Unique Views", "value": 0},
+      {"date": "2026-11-09", "type": "Unique Views", "value": 0},
+      {"date": "2026-11-10", "type": "Unique Views", "value": 0},
+      {"date": "2026-11-11", "type": "Unique Views", "value": 0},
+      {"date": "2026-11-12", "type": "Unique Views", "value": 0},
+      {"date": "2026-11-13", "type": "Unique Views", "value": 0},
+      {"date": "2026-11-14", "type": "Unique Views", "value": 0}
     ]
   },
   "mark": "line",
@@ -528,6 +542,13 @@
       {"date": "2026-11-05", "type": "Total Clones", "value": 0},
       {"date": "2026-11-06", "type": "Total Clones", "value": 0},
       {"date": "2026-11-07", "type": "Total Clones", "value": 1},
+      {"date": "2026-11-08", "type": "Total Clones", "value": 1},
+      {"date": "2026-11-09", "type": "Total Clones", "value": 6},
+      {"date": "2026-11-10", "type": "Total Clones", "value": 0},
+      {"date": "2026-11-11", "type": "Total Clones", "value": 0},
+      {"date": "2026-11-12", "type": "Total Clones", "value": 1},
+      {"date": "2026-11-13", "type": "Total Clones", "value": 1},
+      {"date": "2026-11-14", "type": "Total Clones", "value": 0},
       {"date": "2026-06-16", "type": "Unique Clones", "value": 1},
       {"date": "2026-06-17", "type": "Unique Clones", "value": 2},
       {"date": "2026-06-18", "type": "Unique Clones", "value": 1},
@@ -672,7 +693,14 @@
       {"date": "2026-11-04", "type": "Unique Clones", "value": 0},
       {"date": "2026-11-05", "type": "Unique Clones", "value": 0},
       {"date": "2026-11-06", "type": "Unique Clones", "value": 0},
-      {"date": "2026-11-07", "type": "Unique Clones", "value": 1}
+      {"date": "2026-11-07", "type": "Unique Clones", "value": 1},
+      {"date": "2026-11-08", "type": "Unique Clones", "value": 1},
+      {"date": "2026-11-09", "type": "Unique Clones", "value": 4},
+      {"date": "2026-11-10", "type": "Unique Clones", "value": 0},
+      {"date": "2026-11-11", "type": "Unique Clones", "value": 0},
+      {"date": "2026-11-12", "type": "Unique Clones", "value": 1},
+      {"date": "2026-11-13", "type": "Unique Clones", "value": 1},
+      {"date": "2026-11-14", "type": "Unique Clones", "value": 0}
     ]
   },
   "mark": "line",
