@@ -2,7 +2,7 @@ name: Generate Insights
 
 on:
   schedule:
-    - cron: "0 1 * * 1" # Runs weekly, Mondays 1am UTC
+    - cron: "0 1 1,11,21 * *" # Runs on the 1st, 11th and 21st, 1am UTC
   workflow_dispatch:
 
 permissions:
