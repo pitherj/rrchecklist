@@ -2,7 +2,7 @@
 
 An R package providing two checklists for reliable research practices in both R Markdown and Quarto formats. These checklists help researchers evaluate existing research and document their own research practices.  
 
-These checklists are designed to complement the following guidelines document (preprint available [here](https://pitherj.github.io/example_reproducible_workflow/more/Pither_Vis-Dunbar_concise_guidelines_preprint.pdf)):  
+These checklists are designed to complement the following guidelines document (preprint available [here](https://doi.org/10.32942/X2B37D)):  
 
 Pither, J. and Vis-Dunbar, M. (2026). Concise guidelines and complementary checklists for improving research reliability and reproducibility. CC BY-NC 4.0.
 
